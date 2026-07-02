@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+    color: whitesmoke;
+}
+header{
+    background-color: rgba(240, 255, 255, 0.634);
+    width: 100%;
+    height: 60px;
+    border-radius: 20px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+ header img{
+    width: 50px;
+}
+header ul{
+    display: flex;
+}
+header ul li{
+    list-style: none;
+    margin: 10px;
+}
+header ul li a{
+    color: black;
+    text-decoration: none;
+    transition:width 2s;
+}
+header ul li a:hover{
+    border-bottom: 4px solid red;
+    width: 50px;
+    
+}
+section{
+    width: 100%;
+    height: 100vh; 
+    
+}
+.row{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+   
+}
+p{
+    width: 250px;
+    height: 200px;
+    text-align: justify;
+    padding: 10px;
+    margin: 20px;
+
+}
+.cls{
+    width: 500px;
+    text-align: justify;
+}
+section h2{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+.row1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.col1{
+  margin: 50px;
+    width: 300px;
+    height: 150px;
+    border: 2px groove goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+    font-size: larger;
+    border-radius: 5pxpx;
+        background: #7d2c2c;
+        box-shadow:  9px 9px 9px goldenrod;
+}
+.col2{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+ .col2 p{
+    font-size: 15px;
+}
+.flip-box {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  border: 1px solid #f1f1f1;
+  perspective: 1000px; /* Remove this if you don't want the 3D effect */
+}
+
+/* This container is needed to position the front and back side */
+.flip-box-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+/* Do an horizontal flip when you move the mouse over the flip box container */
+.flip-box:hover .flip-box-inner {
+  transform: rotateY(180deg);
+}
+
+/* Position the front and back side */
+.flip-box-front, .flip-box-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+/* Style the front side (fallback if image is missing) */
+.flip-box-front {
+  background-color: #bbb;
+  color: black;
+}
+
+/* Style the back side */
+.flip-box-back {
+  background-color: dodgerblue;
+  color: white;
+  transform: rotateY(180deg);
+}
+.row2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    flex-wrap: wrap;
+}
+.col3{
+    width: 300px;
+    height: 500px;
+   
+  
+    border: 2px groove whitesmoke ;
+    text-align: justify;
+    padding: 10px;
+    margin: 20px;
+}
+section h3{
+    text-align: center;
+    padding: 30px;
+}
+/* From Uiverse.io by aadium */ 
+.form {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  background-image: linear-gradient(45deg, #330808, 
+  #3a2c09);
+  border-radius: 2.5em;
+  padding: 30px;
+  width: 300px;
+  height: 350px;
+}
+
+.form::before {
+  content: '';
+  background-image: linear-gradient(45deg, #ff0000, 
+  #ffb700);
+  height: 358px;
+  width: 309px;
+  position: absolute;
+  margin-top: -34px;
+  margin-left: px;
+  z-index: -1;
+  border-radius: 2.7em;
+}
+
+.button {
+  margin-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  background: #ff5900;
+  color: black;
+  padding: 0.7em 5.5em;
+  display: flex;
+  align-items: center;
+  border: 2px solid #66da4300;
+  border-radius: 5em;
+  overflow: hidden;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.button:hover {
+  border: 2px solid #ff5900;
+  background: #00000000;
+  color: #ff5900;
+}
+
+.button:active {
+  border: 2px solid #66da4300;
+  background: #ff5900;
+  color: black;
+}
+
+.input {
+  width: calc(100% - 10px);
+  padding: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #66da4300;
+  border-bottom: 1px solid #ff5900;
+  outline: none;
+  background-color: transparent;
+  color: #ff5900;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.2s;
+}
+
+.input:focus {
+  border: 1px solid #66da4300;
+  border-bottom: 1px solid #ff5900;
+  background-color: transparent;
+  color: white;
+}
+
+.input::placeholder {
+  color: #9b725b;
+}
+
+.textarea {
+  font-family: Arial, Helvetica, sans-serif;
+  width: calc(100% - 10px);
+  padding: 8px;
+  height: 100px;
+  margin-bottom: 20px;
+  border: 1px solid #66da4300;
+  border-bottom: 1px solid #ff5900;
+  outline: none;
+  background-color: transparent;
+  color: #ff5900;
+}
+
+.textarea::placeholder {
+  color: #9b725b;
+}
+
+.textarea:focus {
+  border: 1px solid #66da4300;
+  border-bottom: 1px solid #ff5900;
+  background-color: transparent;
+  color: white;
+}
+@media screen and (max-width:400px){
+  *{
+    padding: 0;
+    margin: 0;
+  }
+  body{
+    background-color: black;
+    color: whitesmoke;
+  }
+  header img{
+    width: 30px;
+}
+header{
+    background-color: rgba(47, 250, 250, 0.634);
+    width: 400px;
+    height: 60px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+
+}
+header ul li{
+    list-style: none;
+    margin: 5px;
+}
+#banner img{
+  width:400px;
+}
+.row{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+   
+}
+#about p{
+    width: 350px;
+    height: 200px;
+    text-align: justify;
+    padding: 10px;
+    margin: 20px;
+
+}
+#about .row{
+  display: flex;
+  flex-direction: column;
+
+}
+#about img{
+  width: 400px;
+  margin-top: 150px;
+}
+#tech {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin-top: 350px;
+}
+#project{
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin-top: 1400px;
+}
+#services{
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin-top: 1300px;
+}
+#services p{
+   width: 200px;
+    height: 400px;
+    text-align: justify;
+    padding: 10px;
+    margin-left: 30px;
+
+}
+#contact{
+   display: flex;
+  flex-direction: column;
+  height: auto;
+  margin-top: 1600px;
+}
+
+}
